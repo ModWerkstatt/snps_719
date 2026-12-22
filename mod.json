@@ -12,6 +12,19 @@
                 "url": "https://modwerkstatt.com/downloads/tpf3/basismod"
             },
             "optional": false
+        },
+		{
+            "loadBefore": true,
+            "mod": {
+                "modId": "mw_cargo_load",
+                "revisionMin": 1,
+                "revisionMax": -1
+            },
+            "modInfo": {
+                "displayName": "ModWerkstatt Cargo Load",
+                "url": "https://modwerkstatt.com/downloads/tpf3/cargo-load"
+            },
+            "optional": false
         }
     ],
     "incompatibilities": null,

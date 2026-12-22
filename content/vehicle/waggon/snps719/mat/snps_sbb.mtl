@@ -17,13 +17,13 @@ return {
 			dirt_rust = { 
 				fragmentProperties = {
 					{ 
-						dirtColor = { 0.1254901885986328125, 0.109579898416996002197265625, 0.105313338339328765869140625, },
+						dirtColor = { 0.12549, 0.10958, 0.105313, },
 						dirtFactor = 0,
-						dirtOpacity = 0.0599999986588954925537109375,
+						dirtOpacity = 0.06,
 						dirtScale = 1,
 						rustColor = { 0, 0, 0, },
 						rustFactor = 0,
-						rustOpacity = 0.660000026226043701171875,
+						rustOpacity = 0.66,
 						rustScale = 1,
 					},
 				},
